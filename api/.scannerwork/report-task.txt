@@ -1,0 +1,6 @@
+projectKey=learning-mahen
+serverUrl=https://sonarqube.jatismobile.com
+serverVersion=9.9.0.65466
+dashboardUrl=https://sonarqube.jatismobile.com/dashboard?id=learning-mahen
+ceTaskId=AZin3rvimXUaPcUY1Iwg
+ceTaskUrl=https://sonarqube.jatismobile.com/api/ce/task?id=AZin3rvimXUaPcUY1Iwg
